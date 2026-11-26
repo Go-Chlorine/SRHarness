@@ -1,4 +1,4 @@
-# SRHarness: A Harness for Agentic Symbolic Regression
+# SRHarness: A Harness for Agentic Symbolic Regression 
 
 [English](README.md) | [简体中文](README.zh.md)
 

@@ -1,4 +1,4 @@
-# SRHarness：面向智能体符号回归的研究框架与运行时
+# SRHarness：面向智能体符号回归的研究框架与运行
 
 [English](README.md) | [简体中文](README.zh.md)
 
@@ -114,3 +114,5 @@ sr-harness run \
 ## 开源许可
 
 SRHarness 基于 [MIT License](LICENSE) 开源。
+
+本环境已由 [myt] 成功配置，日期：2026年11月26日
