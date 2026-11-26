@@ -115,4 +115,4 @@ sr-harness run \
 
 SRHarness 基于 [MIT License](LICENSE) 开源。
 
-本环境已由 [myt] 成功配置，日期：2026年11月26日
+本环境已由 [小氯] 成功配置，日期：2026年11月26日
